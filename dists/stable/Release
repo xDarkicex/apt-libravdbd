@@ -2,23 +2,23 @@ Origin: xDarkicex
 Label: libravdbd
 Suite: stable
 Codename: stable
-Version: 1.9.37-beta.6
+Version: 1.9.37
 Architectures: amd64 arm64
 Components: main
 Description: libraVDB daemon — AI-native vector database
-Date: Fri, 18 Dec 2026 04:39:24 UTC
+Date: Fri, 18 Dec 2026 06:37:03 UTC
 MD5Sum:
- cf8fea29c14eb9827268558067375aa1    81530 main/binary-amd64/Packages
- 3c1ce88ef25188dcb93eb50c423a502d    10452 main/binary-amd64/Packages.gz
- 43cae025fa37427551096c6767b606d8    81530 main/binary-arm64/Packages
- 98fd36c5fbeea22e23c0f6957f2bef1f    10460 main/binary-arm64/Packages.gz
+ 06ad48e31202b77923cec24f62220d34    82391 main/binary-amd64/Packages
+ 881d5a318e8900311eaea5f01d060c54    10560 main/binary-amd64/Packages.gz
+ 65710627d1340a7fd9f25e9d91bf4894    82391 main/binary-arm64/Packages
+ c10fef39d95dcb141e39d1c96fd4e4fb    10565 main/binary-arm64/Packages.gz
 SHA1:
- b3430207a2d1d8d7486bc0bf5c6a38289fbd0530    81530 main/binary-amd64/Packages
- 2867c8781dc02caf4a8808b977d9feaddfb377f7    10452 main/binary-amd64/Packages.gz
- ac85660a0f53c46a589a9ae8fce833e7c6b98821    81530 main/binary-arm64/Packages
- c2a13a0af2495ef2f7616d9b48f01600661109b5    10460 main/binary-arm64/Packages.gz
+ 70fd3d06605f03f90c34262382604c5566297afd    82391 main/binary-amd64/Packages
+ b18c987748afb9fcc17117aaeeabc1787bb970fa    10560 main/binary-amd64/Packages.gz
+ 43e1850d231f9cefd4306ec449856969ca87a5aa    82391 main/binary-arm64/Packages
+ fd76ee9230306c8df7b403584f8133077182cd0a    10565 main/binary-arm64/Packages.gz
 SHA256:
- f5db3932e0ad58d8864fcb5046c03c6c4d4916dd57ca76aa64563d7c7bb34567    81530 main/binary-amd64/Packages
- cba46298c0f3459144bb37058618845265a07b6a7a1794bb9ae46ac686767197    10452 main/binary-amd64/Packages.gz
- 4fb18011ee6f7dcf26b9f5d2d17f480575d0d17d07d266b70443cd6f49d0f2e6    81530 main/binary-arm64/Packages
- 7b1da0354a46a2fca64873ae22c7818da212742585078a271de41769d3d59ab4    10460 main/binary-arm64/Packages.gz
+ 7ba83bed01331587a111bb22be3ad628941bf5ee71cfef834372b599dd72b456    82391 main/binary-amd64/Packages
+ 4b6df74507b0528a8014d859a069ca1c969767cef75645fd2f6b083aafafafce    10560 main/binary-amd64/Packages.gz
+ 678d47d87e1c2931edf4befeb45d5287b24eb335acd7eb2b5abecb0f30e946eb    82391 main/binary-arm64/Packages
+ b47f86b88737408f3b58fa2165c09f65aa09578b465ece8924d13ad748ed79d3    10565 main/binary-arm64/Packages.gz

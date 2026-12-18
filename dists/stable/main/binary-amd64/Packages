@@ -1910,6 +1910,27 @@ Description: libraVDB daemon — AI-native vector database with ML embeddings
  Provision models: sudo /usr/lib/libravdbd/provision.sh --target /var/lib/libravdbd
 
 Package: libravdbd
+Version: 1.9.37
+Architecture: amd64
+Maintainer: xDarkicex <contact@darkicex.com>
+Depends: libc6 (>= 2.17), libgomp1
+Filename: pool/main/stable/libravdbd_1.9.37_amd64.deb
+Size: 26096674
+MD5sum: 9ac4a6c4ec632f79f1f26c43b104876b
+SHA1: f05daed5f59f414b150bde4608c6da82804fe77e
+SHA256: 28901ffaad234efbad78160b5a49ef38821e38c6f7e36e941b2550a279e2c420
+Section: utils
+Priority: optional
+Description: libraVDB daemon — AI-native vector database with ML embeddings
+ libravdbd is the daemon component of libraVDB, an AI-native
+ vector database for LLM memory and semantic search. It provides
+ embeddings, summarization, and vector storage through an RPC
+ interface backed by ONNX Runtime and llama.cpp (GGUF).
+ .
+ Start the daemon: systemctl --user start libravdbd
+ Provision models: sudo /usr/lib/libravdbd/provision.sh --target /var/lib/libravdbd
+
+Package: libravdbd
 Version: 1.9.37-beta.1
 Architecture: amd64
 Maintainer: xDarkicex <contact@darkicex.com>
