@@ -5,39 +5,39 @@ Origin: xDarkicex
 Label: libravdbd
 Suite: stable
 Codename: stable
-Version: 1.9.37-beta.4
+Version: 1.9.37-beta.6
 Architectures: amd64 arm64
 Components: main
 Description: libraVDB daemon — AI-native vector database
-Date: Tue, 08 Sep 2026 22:52:26 UTC
+Date: Fri, 18 Dec 2026 04:39:24 UTC
 MD5Sum:
- abd521f3181bbca9e5ec5c7ccff48e48    80655 main/binary-amd64/Packages
- 32b1a6cff3ad5dd0679fb23b662707df    10349 main/binary-amd64/Packages.gz
- 4b92e11643e4e4c90078c43392069471    80655 main/binary-arm64/Packages
- 0a7ef22d2ec3360dd77a441a95974b93    10357 main/binary-arm64/Packages.gz
+ cf8fea29c14eb9827268558067375aa1    81530 main/binary-amd64/Packages
+ 3c1ce88ef25188dcb93eb50c423a502d    10452 main/binary-amd64/Packages.gz
+ 43cae025fa37427551096c6767b606d8    81530 main/binary-arm64/Packages
+ 98fd36c5fbeea22e23c0f6957f2bef1f    10460 main/binary-arm64/Packages.gz
 SHA1:
- d8cf30fb4e4f23a554e26500c051d199266c716d    80655 main/binary-amd64/Packages
- f3b39cc8989ba91dffa0d77f6e2022007efccc77    10349 main/binary-amd64/Packages.gz
- 634b655c7ebff870f7bf335e601ae8c3f22a4328    80655 main/binary-arm64/Packages
- c9d1eb002ed9aa272a9f239250b60e7b308d3cd8    10357 main/binary-arm64/Packages.gz
+ b3430207a2d1d8d7486bc0bf5c6a38289fbd0530    81530 main/binary-amd64/Packages
+ 2867c8781dc02caf4a8808b977d9feaddfb377f7    10452 main/binary-amd64/Packages.gz
+ ac85660a0f53c46a589a9ae8fce833e7c6b98821    81530 main/binary-arm64/Packages
+ c2a13a0af2495ef2f7616d9b48f01600661109b5    10460 main/binary-arm64/Packages.gz
 SHA256:
- 253f48ccf3ff45193100ef58ab0417fca93df50db0544c86dc4793751d4b6c2e    80655 main/binary-amd64/Packages
- 4cb96eb464ee94045b8bc19b1a4639c2e1b510d779e2eca1bb253212e34eab35    10349 main/binary-amd64/Packages.gz
- b3eece5ee31a9647ceffee44aff3f2d087f1047102f91708ac082cac466e1b35    80655 main/binary-arm64/Packages
- 311fb71cec7ac1ce773dedcc6e6392ef945bb3b1332b04c7d40535160f054c9c    10357 main/binary-arm64/Packages.gz
+ f5db3932e0ad58d8864fcb5046c03c6c4d4916dd57ca76aa64563d7c7bb34567    81530 main/binary-amd64/Packages
+ cba46298c0f3459144bb37058618845265a07b6a7a1794bb9ae46ac686767197    10452 main/binary-amd64/Packages.gz
+ 4fb18011ee6f7dcf26b9f5d2d17f480575d0d17d07d266b70443cd6f49d0f2e6    81530 main/binary-arm64/Packages
+ 7b1da0354a46a2fca64873ae22c7818da212742585078a271de41769d3d59ab4    10460 main/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEESxm2iMlSmt1Gs3gz7/ZP0DLj1DYFAmqgkasACgkQ7/ZP0DLj
-1DYsew/+K1b/jFZkrahomre7pGS60LAHvkiQii0wh5x4Elxd2kFFpN0ZhNXd3Ktl
-8vflKf+zDJJDoHlMhHeHDnJDnOv1QCQXV9Q2Sht2M+rjZiaDl6MF3xCivirI9ZJ+
-Rbp+kRtGePM76ERiF+vI+h6KETqhaB8LTmO/hrzKqLRMP6Onx1kuWE1zQpJY97/j
-JEnP0TpW675WD6WHMpmryXwd+7XPAnI22WmNzTHOmSGGGxwb99Ht8RyWPikaxiRi
-C5EEmhLhCv8yU1gnk2fs3JL0TTcpOtx+lEWwyfwRQaA77445hL3F1+eNjE0rbYmQ
-hCkwM1WRo3lvVkOa7ZTDTXI8WarnVwgeR7p0/MHrWy3mRtE8sy9s+SjUFGAjyvb4
-7WPNzod0YIZORtUREXswNaLqKB51V7hMtkzOL4tzwgdvR2r7f6w4b8jdpesU2UF9
-6dwb/Qkzu1anxxUS8ZkugJqxSITYir6YJi9XuQp8g8sPBBVjgYOkfuzadxdbIK4/
-umyn3oCFORFxioZPtNBFFKpZtdlDeK3rj6iM0aBM3gm76Z7EhCQLIcTpz6IR0U8z
-9Cra/Skdxyllg2EZFq4wEjn5RKft9raTjg30hh8iclAwdLYDiJiA/m4vnivPtgMx
-pTrvEvril2WgHodUka9O+Jyw2ecViN0iijLNpMUGvo9V7LaP+RE=
-=00us
+iQIzBAEBCgAdFiEESxm2iMlSmt1Gs3gz7/ZP0DLj1DYFAmskuP0ACgkQ7/ZP0DLj
+1DZ8YA//cA1v8YochUQF8XyIgoyskTLrj9sRoG4Tbgs2Zfi4/r9igZzvydzKE/h3
+0qIpiBFojOlnuuoEHWyL+YqPh9atHBFXKDfWBa4eoak+HTLTiueUb6C++8YXXDFx
+HxydS9c0fWbXFe0eCMSqc72vVTeuW1GVr9x+CZPgmrtkIquqX0fygOC4ux2LSuM1
+WlUSbPdZE062EPg9v8NaHnq+TycWr8wVndrnLJIjPfKl+RIDNi0eKjo8YqzNm57J
+wazjObepbY9t2I8TzCzUx4oDwgYU3iXHJPx1dSffsbb5/5fOCX/XsH4OYfPmADDR
+Gd9ylTkOHTcnVqtTNMN8TqY5+rAl7ei179xUw118HFKTn1svRzJ/ly7v9BOdSXpm
+LZL5LaIrKUelxsxL/VxmyQ1MUV5ED77PhaaUL7cQrPrxP/WOXy7Y0Ju+p+hCTn9f
+CvRvqttpx4zNRbMkYENPMF/umxXbEQZk28fKfUTk5+xG/0o4oi0fqgJWBepYJXJr
+dERDaHHfLzTUhJWwq6g/QGpvkFa1fs88OldjLY/9F8KT+jqrvI2mHKvGaWtVL1IX
+a493bHebQoi07yPd+JWOJuGmnepEUl3xUCMCD7Nl0X0dKem8c/AN7XAp/zFPtbFQ
+A/W+xp0AZ7zmUIIkyRM0jlpB6unFNqshafTJcguguTAfsvF5hZc=
+=xzfk
 -----END PGP SIGNATURE-----
